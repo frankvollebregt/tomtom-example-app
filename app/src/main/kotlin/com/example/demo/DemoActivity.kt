@@ -40,6 +40,7 @@ import androidx.compose.ui.semantics.testTagsAsResourceId
 import androidx.lifecycle.viewmodel.MutableCreationExtras
 import com.example.Destination
 import com.example.Destination.ChildActivityDestination
+import com.example.Destination.ChildActivityDestination.RestrictionsMapDestination
 import com.example.Destination.ChildActivityDestination.AutocompleteDestination
 import com.example.Destination.ChildActivityDestination.EvSearchDestination
 import com.example.Destination.ChildActivityDestination.ManualMapManagementDestination
@@ -48,6 +49,7 @@ import com.example.Destination.ChildActivityDestination.PoiSearchAreaDestination
 import com.example.Destination.ChildActivityDestination.RoutePlanningDestination
 import com.example.Destination.ChildActivityDestination.RoutingWithWaypointsDestination
 import com.example.MainActivity.Companion.DESTINATION_KEY
+import com.example.RestrictionsMap
 import com.example.application.common.MARKERS_ZOOM_PADDING_DP
 import com.example.application.common.ui.ErrorSnackbarHost
 import com.example.application.common.ui.safeAreaStartPadding
@@ -117,6 +119,7 @@ private fun DemoScreen(
             is AutocompleteDestination -> AutocompleteScreen(demoViewModel = demoViewModel)
             is PoiSearchAreaDestination -> PoiSearchAreaScreen(demoViewModel = demoViewModel)
             is ManualMapManagementDestination -> ManualMapManagementScreen(demoViewModel = demoViewModel)
+            is RestrictionsMapDestination -> RestrictionsMap()
             else -> {}
         }
 

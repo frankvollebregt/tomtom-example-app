@@ -213,4 +213,7 @@ limitations under the License.
     <string name="settings_label_telemetry_consent_location_only">Location only</string>
     <string name="settings_label_telemetry_consent_on">On</string>
     <string name="settings_title">Settings</string>
+
+    <string name="restrictions_map_title">Map with vehicle restrictions</string>
+    <string name="restrictions_map_subtitle">Demonstrates the vehicle restrictions visibility bug</string>
 </resources>

@@ -34,6 +34,7 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.tooling.preview.PreviewLightDark
 import androidx.compose.ui.unit.dp
 import com.example.Destination.ChildActivityDestination.NavigationActivityDestination
+import com.example.Destination.ChildActivityDestination.RestrictionsMapDestination
 import com.example.Destination.DemoListScreenDestination
 import com.example.application.ui.theme.NavSdkExampleTheme
 
@@ -59,6 +60,14 @@ fun MainScreen(
                 onClick = { onNavigateToDestination(DemoListScreenDestination) },
                 title = stringResource(R.string.demo_examples_title),
                 subtitle = stringResource(R.string.demo_examples_subtitle),
+            )
+        }
+
+        item {
+            DestinationCard(
+                onClick = { onNavigateToDestination(RestrictionsMapDestination) },
+                title = stringResource(R.string.restrictions_map_title),
+                subtitle = stringResource(R.string.restrictions_map_subtitle),
             )
         }
     }

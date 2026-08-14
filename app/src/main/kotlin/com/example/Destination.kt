@@ -28,6 +28,9 @@ sealed interface Destination {
         object NavigationActivityDestination : ChildActivityDestination(NavigationActivity::class.java.name)
 
         @Serializable
+        object RestrictionsMapDestination: ChildActivityDestination(DemoActivity::class.java.name)
+
+        @Serializable
         object RoutePlanningDestination : ChildActivityDestination(DemoActivity::class.java.name)
 
         @Serializable

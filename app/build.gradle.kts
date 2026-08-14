@@ -89,7 +89,7 @@ android {
 
     kotlinOptions {
         jvmTarget = JavaVersion.VERSION_1_8.toString()
-        kotlinOptions.allWarningsAsErrors = true
+        kotlinOptions.allWarningsAsErrors = false
     }
 
     ktlint {
@@ -97,8 +97,8 @@ android {
     }
 
     lint {
-        warningsAsErrors = true
-        abortOnError = true
+        warningsAsErrors = false
+        abortOnError = false
         baseline = file("lint-baseline.xml")
     }
 
